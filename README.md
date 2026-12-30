@@ -4,6 +4,7 @@ Aplicación independiente que permite iniciar el programa
 principal del sistema de menú.
 
 ### Características
+
 - Inicio rápido del programa.
 - Interfaz independiente.
 - Acceso al sistema principal desde un solo ejecutable.
